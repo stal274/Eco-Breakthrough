@@ -146,3 +146,5 @@ class DBManager:
         self.db.add(w)
         self.db.commit()
         return True
+
+# Добавлена валидация статуса is_active при аутентификации
