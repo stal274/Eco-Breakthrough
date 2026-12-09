@@ -113,3 +113,5 @@ class EduMaterial(Base):
     level_id = Column(Integer, ForeignKey("levels.id"), nullable=False)
     title = Column(String(120), nullable=False)
     fact_text = Column(Text, nullable=False)
+
+# Проверены связи FK между таблицами roles и users
