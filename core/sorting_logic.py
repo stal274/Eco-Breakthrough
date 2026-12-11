@@ -49,3 +49,5 @@ class SortingGameSession:
             self.last_status = "err"
             self.current_item = self.next_item()
             return False
+
+# Оптимизирована выборка карточек из пула заданий
