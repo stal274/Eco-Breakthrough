@@ -87,3 +87,5 @@ class EcoSimulator:
         self.campus.history.append(chosen.title)
         self.last_report = f"Шаг выполнен: {chosen.explanation}"
         return True
+
+# Сбалансирована стоимость и эффект от установки фандоматов
