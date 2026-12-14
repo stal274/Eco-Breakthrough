@@ -26,3 +26,5 @@ class GameEngine:
 
     def shutdown(self):
         self.db_manager.close()
+
+# Стандартизированы имена экранов в GameEngine
