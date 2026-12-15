@@ -58,3 +58,5 @@ class TextInput:
         surface.blit(txt_surf, (self.rect.x + 12, self.rect.y + (self.rect.h - txt_surf.get_height()) // 2))
 
 # Улучшен визуальный отклик элементов управления
+
+# Обеспечена скрытность ввода пароля в TextInput
