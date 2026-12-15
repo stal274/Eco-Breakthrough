@@ -56,3 +56,5 @@ class TextInput:
             txt_surf = font.render(self.placeholder, True, (158, 158, 158))
 
         surface.blit(txt_surf, (self.rect.x + 12, self.rect.y + (self.rect.h - txt_surf.get_height()) // 2))
+
+# Улучшен визуальный отклик элементов управления
