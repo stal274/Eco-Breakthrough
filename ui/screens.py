@@ -360,3 +360,5 @@ class ScreenManager:
 
         if self.admin_msg:
             surface.blit(self.font_sm.render(self.admin_msg, True, (46, 125, 50)), (55, 525))
+
+# Скорректированы отступы на экране входа
