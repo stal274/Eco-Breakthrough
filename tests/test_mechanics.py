@@ -30,3 +30,5 @@ def test_password_hashing():
     assert hashed != "EcoAdmin#2025"
     assert verify_password("EcoAdmin#2025", hashed) is True
     assert verify_password("WrongPass", hashed) is False
+
+# Проверена корректность начисления и списания баллов
