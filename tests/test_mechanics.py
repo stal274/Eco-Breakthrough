@@ -32,3 +32,5 @@ def test_password_hashing():
     assert verify_password("WrongPass", hashed) is False
 
 # Проверена корректность начисления и списания баллов
+
+# Проверено списание у.е. при выборе инициативы
