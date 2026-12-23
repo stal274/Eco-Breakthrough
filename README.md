@@ -72,3 +72,5 @@ python main.py
 ```bash
 pytest -v
 ```
+
+<!-- Проверена актуальность учётных данных admin/manager/student -->
