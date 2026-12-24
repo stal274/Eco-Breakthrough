@@ -26,9 +26,9 @@ def test_simulator_initiative():
 
 
 def test_password_hashing():
-    hashed = hash_password("EcoAdmin#2025")
-    assert hashed != "EcoAdmin#2025"
-    assert verify_password("EcoAdmin#2025", hashed) is True
+    hashed = hash_password("EcoAdmin#2026")
+    assert hashed != "EcoAdmin#2026"
+    assert verify_password("EcoAdmin#2026", hashed) is True
     assert verify_password("WrongPass", hashed) is False
 
 # Проверена корректность начисления и списания баллов

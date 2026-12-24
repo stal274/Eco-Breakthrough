@@ -204,7 +204,7 @@ class ScreenManager:
             err = self.font_xs.render(self.login_error, True, (198, 40, 40))
             surface.blit(err, (640 - err.get_width() // 2, 455))
 
-        hint = self.font_xs.render("Тестовые аккаунты: admin / EcoAdmin#2025 | manager / EcoManager#2025 | student / EcoUser#2025", True, (84, 110, 122))
+        hint = self.font_xs.render("Тестовые аккаунты: admin / EcoAdmin#2026 | manager / EcoManager#2026 | student / EcoUser#2026", True, (84, 110, 122))
         surface.blit(hint, (640 - hint.get_width() // 2, 525))
 
     def _draw_menu(self, surface):
