@@ -159,6 +159,7 @@ class ScreenManager:
                     self.admin_msg = "Ошибка: укажите корректный код бака (plastic, paper, glass, organic)."
 
     def draw(self, surface):
+        self.draw_author_footer(surface)
         surface.fill((238, 243, 246))
         scr = self.engine.current_screen
 
@@ -378,3 +379,10 @@ class ScreenManager:
 # Реализовано сохранение новых материалов в БД через интерфейс
 
 # Подобраны контрастные цвета и размеры шрифтов
+
+    def draw_author_footer(self, surface):
+        """Отрисовка информации об авторе и теме ВКР в нижней части экрана."""
+        font_info = pygame.font.SysFont("Arial", 14)
+        text = "Автор: Плющай Павел Александрович | ВКР: Разработка ИС для формирования экологической культуры обучающихся (МУИВ)"
+        lbl = font_info.render(text, True, (90, 105, 115))
+        surface.blit(lbl, (20, surface.get_height() - 26))
