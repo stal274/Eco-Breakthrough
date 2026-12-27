@@ -22,9 +22,9 @@ def seed():
 
     # 2. Пользователи (таблица 1 отчёта)
     users_seed = [
-        (r_admin.id, "admin", "Администратор системы", "EcoAdmin#2025", 320, 88.0),
-        (r_manager.id, "manager", "Сотрудник НОЦУР МУИВ", "EcoManager#2025", 210, 81.5),
-        (r_student.id, "student", "Плющай П. А.", "EcoUser#2025", 155, 78.0),
+        (r_admin.id, "admin", "Администратор системы", "EcoAdmin#2026", 320, 88.0),
+        (r_manager.id, "manager", "Сотрудник НОЦУР МУИВ", "EcoManager#2026", 210, 81.5),
+        (r_student.id, "student", "Плющай П. А.", "EcoUser#2026", 155, 78.0),
     ]
     created_users = {}
     for role_id, login, full_name, pwd, score, rating in users_seed:
