@@ -33,8 +33,8 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/stal274/Unity_template
-cd Unity_template
+git clone https://github.com/stal274/Eco-Breakthrough
+cd Eco-Breakthrough
 ```
 
 2. Создайте и активируйте виртуальное окружение:
